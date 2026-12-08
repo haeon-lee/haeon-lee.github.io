@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>이하언 (Haeon Lee) — 기계공학 R&amp;D 포트폴리오</title>
+  <meta name="description" content="경상국립대학교 기계융합공학과 이하언(Haeon Lee)의 기계공학 R&D 포트폴리오 — 정밀가공·복합재 연구, CATIA 기구설계, 메카트로닉스 계측." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- Architectural Flat Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Haeon Lee Home">
+        <span class="brand-name">HAEON LEE</span>
+        <span class="brand-sep">/</span>
+        <span class="brand-role">MECH R&amp;D</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#hero" class="nav-link active" data-i18n="navOverview">개요</a>
+        <a href="#projects" class="nav-link" data-i18n="navProjects">프로젝트</a>
+        <a href="#experience" class="nav-link" data-i18n="navExperience">연구·이력</a>
+        <a href="#skills" class="nav-link" data-i18n="navSkills">기술 스택</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- [KR | EN] Bilingual Text Toggle -->
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn active" data-lang="kr" aria-pressed="true">KR</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <a href="#contact" class="btn btn-sm btn-outline" data-i18n="navContact">연락처</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#hero" class="mobile-nav-link" data-i18n="navOverview">개요</a>
+      <a href="#projects" class="mobile-nav-link" data-i18n="navProjects">프로젝트</a>
+      <a href="#experience" class="mobile-nav-link" data-i18n="navExperience">연구·이력</a>
+      <a href="#skills" class="mobile-nav-link" data-i18n="navSkills">기술 스택</a>
+      <a href="#contact" class="mobile-nav-link" data-i18n="navContact">연락처</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 01. HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <p class="hero-eyebrow spec-mono" data-i18n="heroEyebrow">경상국립대학교 기계융합공학과 · 3MLAB 학부연구생</p>
+
+            <h1 class="hero-title">
+              <span data-i18n="heroNamePrimary">이하언</span>
+              <span class="hero-secondary-name" data-i18n="heroNameSecondary">HAEON LEE</span>
+            </h1>
+
+            <p class="hero-positioning" data-i18n="heroPositioning">
+              정밀 가공·복합재 연구와 CATIA 기구설계, 다중 센서 계측을 실물 시제품과 정량 데이터로 증명하는 기계공학 R&amp;D 엔지니어
+            </p>
+
+            <!-- 3 Spec-Sheet Metric Blocks (Sharp Architectural Borders) -->
+            <div class="hero-specs" aria-label="Key metrics">
+              <div class="spec-item">
+                <span class="spec-val spec-mono" data-i18n="badge1Num">2건</span>
+                <span class="spec-label" data-i18n="badge1Label">학회 발표 (제1저자 · 공저자)</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-val spec-mono" data-i18n="badge2Num">3.8 / 4.5</span>
+                <span class="spec-label" data-i18n="badge2Label">전공학점 (전체 3.5)</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-val spec-mono" data-i18n="badge3Num">제10대</span>
+                <span class="spec-label" data-i18n="badge3Label">학과 학생회장 · 공군 ROTC</span>
+              </div>
+            </div>
+
+            <!-- Email Contact Controls (No empty GitHub/LinkedIn links, No phone number) -->
+            <div class="hero-actions">
+              <a href="mailto:haon5125@naver.com" class="btn btn-primary">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="square" aria-hidden="true"><rect width="20" height="16" x="2" y="4"/><path d="m22 7-10 6L2 7"/></svg>
+                <span data-i18n="btnSendMail">메일 보내기</span>
+              </a>
+
+              <button type="button" class="email-copy-btn" data-copy="haon5125@naver.com" title="Copy personal email">
+                <span class="mono-raw">haon5125@naver.com</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true"><rect width="13" height="13" x="9" y="9"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>
+              </button>
+
+              <button type="button" class="email-copy-btn" data-copy="haon5125@gnu.ac.kr" title="Copy university email">
+                <span class="mono-raw">haon5125@gnu.ac.kr</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true"><rect width="13" height="13" x="9" y="9"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Sharp 2px Architectural Portrait Frame -->
+          <div class="hero-portrait-col">
+            <div class="portrait-frame">
+              <img
+                src="./assets/images/profile-haeon-lee.png"
+                alt="Haeon Lee Portrait"
+                width="996"
+                height="1280"
+                fetchpriority="high"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. PROJECTS SECTION (Featured 4 + Archive 8) -->
+    <section class="section border-top" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow spec-mono" data-i18n="featuredEyebrow">01 / SELECTED WORK</span>
+          <h2 class="section-title" data-i18n="featuredTitle">Featured Projects</h2>
+          <p class="section-lead" data-i18n="featuredLead">정밀 가공 연구, 항공기·터보팬 3D CAD, 기구 시제품 제작, 공구 상태 모니터링 등 핵심 R&amp;D 대표작 4선입니다. 카드를 클릭하면 Case Study 상세 보고서를 확인할 수 있습니다.</p>
+        </div>
+
+        <!-- 2-Column Large 16:9 Showcase Grid -->
+        <div class="featured-grid" id="featuredGrid"></div>
+
+        <!-- Archive / Other Projects Sub-section -->
+        <div class="archive-wrap">
+          <div class="archive-head">
+            <div>
+              <span class="section-eyebrow spec-mono" data-i18n="archiveEyebrow">ARCHIVE / OTHER PROJECTS</span>
+              <h3 class="archive-title" data-i18n="archiveTitle">추가 연구 · 메카트로닉스 · 산업 분석 · 리더십</h3>
+            </div>
+
+            <div class="archive-filters" role="tablist" aria-label="Archive project filters">
+              <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true"><span data-i18n="filterAll">전체</span> <span class="spec-mono">08</span></button>
+              <button type="button" class="filter-tab" data-filter="mechatronics" role="tab" aria-selected="false"><span data-i18n="filterMechatronics">메카트로닉스</span> <span class="spec-mono">03</span></button>
+              <button type="button" class="filter-tab" data-filter="research" role="tab" aria-selected="false"><span data-i18n="filterResearch">연구실</span> <span class="spec-mono">02</span></button>
+              <button type="button" class="filter-tab" data-filter="industry" role="tab" aria-selected="false"><span data-i18n="filterIndustry">글로벌·산업</span> <span class="spec-mono">02</span></button>
+              <button type="button" class="filter-tab" data-filter="leadership" role="tab" aria-selected="false"><span data-i18n="filterLeadership">리더십</span> <span class="spec-mono">01</span></button>
+            </div>
+          </div>
+
+          <!-- 3-Column Compact Cards Grid -->
+          <div class="archive-grid" id="archiveGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. EXPERIENCE, PUBLICATIONS & EDUCATION -->
+    <section class="section border-top" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow spec-mono" data-i18n="expEyebrow">02 / CREDENTIALS &amp; EXPERIENCE</span>
+          <h2 class="section-title" data-i18n="expTitle">학술 실적 · 학력 · 주요 이력</h2>
+          <p class="section-lead" data-i18n="expLead">학술대회 논문 발표와 전공 기초, 연구실·학생회·공군 ROTC를 통해 다져온 기계공학 R&amp;D 및 조직 리더십 이력입니다.</p>
+        </div>
+
+        <!-- Academic Publications (No Patents) -->
+        <div class="sub-block">
+          <div class="sub-label-row">
+            <h3 data-i18n="pubSubTitle">학술 발표 및 연구 실적</h3>
+            <span class="spec-mono muted" data-i18n="pubSubMono">CONFERENCE PROCEEDINGS</span>
+          </div>
+
+          <div class="pub-list">
+            <article class="pub-row" data-open-project="ksme-2025" tabindex="0" role="button">
+              <div class="pub-left">
+                <span class="tag tag-navy spec-mono" data-i18n="pub1Role">제1저자 · FIRST AUTHOR</span>
+                <span class="pub-venue spec-mono" data-i18n="pub1Venue">대한기계학회 경남지회</span>
+              </div>
+              <div class="pub-center">
+                <h4 data-i18n="pub1Title">티타늄 가공 시 냉각 방식에 따른 엔드밀 마모 연구</h4>
+                <p data-i18n="pub1Desc">Ti-6Al-4V 엔드밀링 공정에서 Wet · MQL · Indirect LN2 · CryoMQL 냉각 조건별 절삭력과 플랭크 마모 정량 분석 (CryoMQL 마모 0.08 mm 달성, MQL 대비 43% 저감)</p>
+              </div>
+              <div class="pub-right">
+                <span class="case-link spec-mono" data-i18n="caseStudyLink">CASE STUDY →</span>
+              </div>
+            </article>
+
+            <article class="pub-row" data-open-project="ksmte-milling" tabindex="0" role="button">
+              <div class="pub-left">
+                <span class="tag spec-mono" data-i18n="pub2Role">공저자 · CO-AUTHOR</span>
+                <span class="pub-venue spec-mono" data-i18n="pub2Venue">한국생산제조학회</span>
+              </div>
+              <div class="pub-center">
+                <h4 data-i18n="pub2Title">머시닝센터 밀링 가공 시 모바일 디바이스 기반 절삭 공구 마모 모니터링 실험</h4>
+                <p data-i18n="pub2Desc">머시닝센터(MCT) 밀링 가공 환경에서 모바일 디바이스 센싱을 활용한 저비용 절삭 공구 마모 상태 모니터링 실험 연구 참여</p>
+              </div>
+              <div class="pub-right">
+                <span class="case-link spec-mono" data-i18n="caseStudyLink">CASE STUDY →</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Education · Language · Military Officer Track -->
+        <div class="sub-block">
+          <div class="sub-label-row">
+            <h3 data-i18n="bgSubTitle">학력 · 어학 · 병역</h3>
+            <span class="spec-mono muted" data-i18n="bgSubMono">BACKGROUND</span>
+          </div>
+
+          <div class="meta-three-grid">
+            <article class="flat-card">
+              <span class="card-eyebrow spec-mono">EDUCATION</span>
+              <h4 class="card-heading" data-i18n="eduTitle">경상국립대학교 기계융합공학과</h4>
+              <p class="card-sub" data-i18n="eduSub">공과대학 기계융합공학과 (창원산학캠퍼스)</p>
+              <div class="stat-rows">
+                <div class="stat-row">
+                  <span data-i18n="eduMajorLabel">전공 학점</span>
+                  <strong class="spec-mono navy">3.8 / 4.5</strong>
+                </div>
+                <div class="stat-row">
+                  <span data-i18n="eduTotalLabel">전체 학점</span>
+                  <strong class="spec-mono">3.5 / 4.5</strong>
+                </div>
+              </div>
+            </article>
+
+            <article class="flat-card">
+              <span class="card-eyebrow spec-mono">LANGUAGE</span>
+              <h4 class="card-heading">TOEIC Speaking IM2</h4>
+              <p class="card-sub spec-mono" data-i18n="langSub">2026.06 취득</p>
+              <p class="card-body" data-i18n="langBody">글로벌 기술 커뮤니케이션 및 대만 ITRI·TSMC 해외 첨단 제조 클러스터 탐방(GPP A.C.E. 팀장), 영문 초록·공학 보고서 작성 수행.</p>
+            </article>
+
+            <article class="flat-card">
+              <span class="card-eyebrow spec-mono">OFFICER TRACK</span>
+              <h4 class="card-heading" data-i18n="rotcTitle">공군 ROTC 후보생</h4>
+              <p class="card-sub spec-mono" data-i18n="rotcSub">2028.02 — 2031.02 장교 복무 예정</p>
+              <p class="card-body" data-i18n="rotcBody">대한민국 공군 학군사관후보생으로서 조직 규율, 책임 완수, 위기 대응 및 기술 리더십 역량을 체계적으로 함양 중입니다.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Research & Leadership Roles -->
+        <div class="sub-block">
+          <div class="sub-label-row">
+            <h3 data-i18n="rolesSubTitle">연구실 및 리더십 활동</h3>
+            <span class="spec-mono muted" data-i18n="rolesSubMono">EXPERIENCE</span>
+          </div>
+
+          <div class="exp-two-grid">
+            <article class="flat-card">
+              <div class="exp-top">
+                <span class="card-eyebrow spec-mono">UNDERGRADUATE RESEARCHER</span>
+                <span class="spec-mono muted">3MLAB</span>
+              </div>
+              <h4 class="card-heading" data-i18n="labRoleTitle">학부연구생 (일반 연구원)</h4>
+              <p class="card-sub" data-i18n="labRoleSub">Multiscale Meta Manufacturing Lab (3MLab) · 경상국립대학교</p>
+              <ul class="clean-list" id="labBulletsList"></ul>
+            </article>
+
+            <article class="flat-card">
+              <div class="exp-top">
+                <span class="card-eyebrow spec-mono">STUDENT COUNCIL PRESIDENT</span>
+                <span class="spec-mono muted" data-i18n="councilPeriod">2026학년도 · 제10대</span>
+              </div>
+              <h4 class="card-heading" data-i18n="councilRoleTitle">기계융합공학과 학생회장</h4>
+              <p class="card-sub" data-i18n="councilRoleSub">15명 규모 학생회 총괄 (회장·부회장·5개 부서)</p>
+              <ul class="clean-list" id="councilBulletsList"></ul>
+              <div class="card-action-foot">
+                <button type="button" class="text-action-btn spec-mono" data-open-project="leadership-council" data-i18n="councilViewBtn">리더십 상세 · 증빙 사진 보기 →</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. TECHNICAL SKILLS -->
+    <section class="section border-top" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow spec-mono" data-i18n="skillsEyebrow">03 / TECHNICAL CAPABILITIES</span>
+          <h2 class="section-title" data-i18n="skillsTitle">보유 툴 및 기술 스택</h2>
+          <p class="section-lead" data-i18n="skillsLead">기구 설계와 적층 제조, 유한요소 해석, 임베디드 프로그래밍 및 실험 계측까지 일관된 기계공학 R&amp;D 툴 체인을 운용합니다.</p>
+        </div>
+
+        <div class="skills-matrix">
+          <article class="skill-col">
+            <span class="skill-cat-num spec-mono">01</span>
+            <h3 data-i18n="skill1Title">3D CAD / 제작</h3>
+            <div class="spec-tags">
+              <span class="stag primary">CATIA</span>
+              <span class="stag primary">Autodesk Inventor</span>
+              <span class="stag primary">Bambu Studio</span>
+            </div>
+            <p data-i18n="skill1Desc">복합곡면 Part/Surface 모델링, 대형 어셈블리 간섭 검토, DMU Kinematics, FDM 공차 보정 및 시제품 반복 제작</p>
+          </article>
+
+          <article class="skill-col">
+            <span class="skill-cat-num spec-mono">02</span>
+            <h3 data-i18n="skill2Title">CAE / 해석</h3>
+            <div class="spec-tags">
+              <span class="stag primary">ANSYS</span>
+            </div>
+            <p data-i18n="skill2Desc">구조 강성·응력 거동 검토 및 1DOF 동적 진동 전달률(FRF)·공진 대역 실험-해석 연계 검증</p>
+          </article>
+
+          <article class="skill-col">
+            <span class="skill-cat-num spec-mono">03</span>
+            <h3 data-i18n="skill3Title">프로그래밍</h3>
+            <div class="spec-tags">
+              <span class="stag primary">Python</span>
+              <span class="stag primary">C</span>
+              <span class="stag primary">C++</span>
+              <span class="stag primary">Unity</span>
+            </div>
+            <p data-i18n="skill3Desc">실험 데이터 처리·시각화, ESP32/Arduino 센서 제어 및 필터링 펌웨어, 3D 인터랙티브 시뮬레이션</p>
+          </article>
+
+          <article class="skill-col">
+            <span class="skill-cat-num spec-mono">04</span>
+            <h3 data-i18n="skill4Title">계측 · 신호처리</h3>
+            <div class="spec-tags">
+              <span class="stag">ESP32 / Arduino</span>
+              <span class="stag">Kistler Dynamometer</span>
+              <span class="stag">FFT Analysis</span>
+              <span class="stag">MAF / Exp. Filter</span>
+            </div>
+            <p data-i18n="skill4Desc">다중 물리량 센서 캘리브레이션(오차 &lt;0.5%), 노이즈 필터링, 공구 마모 현미경 정량 평가</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. CONTACT SECTION -->
+    <section class="section border-top" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-intro">
+            <span class="section-eyebrow spec-mono" data-i18n="contactEyebrow">04 / CONTACT</span>
+            <h2 class="section-title" data-i18n="contactTitle">문의 및 연락처</h2>
+            <p class="section-lead" data-i18n="contactLead">기계공학 R&amp;D 직무 채용, 산학 프로젝트 및 연구 협업 문의를 환영합니다. 개인 또는 학교 이메일로 연락 주시면 신속히 회신드리겠습니다.</p>
+          </div>
+
+          <div class="contact-rows">
+            <div class="contact-row">
+              <div>
+                <span class="contact-label spec-mono" data-i18n="contactPersonal">PERSONAL</span>
+                <strong class="contact-email mono-raw">haon5125@naver.com</strong>
+              </div>
+              <div class="contact-btns">
+                <button type="button" class="btn btn-sm btn-outline" data-copy="haon5125@naver.com" data-i18n="btnCopy">복사</button>
+                <a href="mailto:haon5125@naver.com" class="btn btn-sm btn-primary" data-i18n="btnSendMail">메일 보내기</a>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <span class="contact-label spec-mono" data-i18n="contactUniversity">UNIVERSITY</span>
+                <strong class="contact-email mono-raw">haon5125@gnu.ac.kr</strong>
+              </div>
+              <div class="contact-btns">
+                <button type="button" class="btn btn-sm btn-outline" data-copy="haon5125@gnu.ac.kr" data-i18n="btnCopy">복사</button>
+                <a href="mailto:haon5125@gnu.ac.kr" class="btn btn-sm btn-primary" data-i18n="btnSendMail">메일 보내기</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="spec-mono" data-i18n="footerText">© 2026 이하언 (HAEON LEE) · 경상국립대학교 기계융합공학과</span>
+      <a href="#top" class="footer-top spec-mono" data-i18n="backToTop">TOP ↑</a>
+    </div>
+  </footer>
+
+  <!-- CASE STUDY MODAL -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-sheet">
+      <!-- Sticky Top Bar (Includes live KR | EN switcher!) -->
+      <div class="modal-topbar">
+        <div class="modal-crumb">
+          <span class="spec-mono navy" id="modalCode">CASE 01</span>
+          <span class="crumb-sep">/</span>
+          <span class="spec-mono muted" id="modalCategory">PRECISION MACHINING</span>
+        </div>
+
+        <div class="modal-topbar-right">
+          <div class="lang-toggle" role="group" aria-label="Modal language switch">
+            <button type="button" class="lang-btn active" data-lang="kr" aria-pressed="true">KR</button>
+            <span class="lang-sep" aria-hidden="true">|</span>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">
+            <span class="spec-mono esc-hint">ESC</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Scrollable Case Study Content -->
+      <div class="modal-scroll" id="modalBodyScroll">
+        <article class="case-article">
+          <header class="case-header">
+            <h3 id="modalTitle"></h3>
+            <p class="case-subtitle" id="modalSubtitle"></p>
+            <div class="case-kpis" id="modalKpis"></div>
+          </header>
+
+          <!-- Large Representative Hero Image -->
+          <figure class="case-hero-figure">
+            <img id="caseHeroImg" src="" alt="" />
+            <button type="button" class="hero-zoom-trigger spec-mono" id="caseHeroZoomBtn" title="Zoom image">
+              <span>ZOOM +</span>
+            </button>
+          </figure>
+
+          <!-- 3-Column Metadata Summary Bar -->
+          <div class="case-meta-bar">
+            <div class="meta-cell">
+              <span class="meta-k spec-mono" data-i18n="metaPeriod">PERIOD / CONTEXT</span>
+              <span class="meta-v" id="modalPeriod"></span>
+            </div>
+            <div class="meta-cell">
+              <span class="meta-k spec-mono" data-i18n="metaRole">ROLE</span>
+              <span class="meta-v" id="modalRole"></span>
+            </div>
+            <div class="meta-cell">
+              <span class="meta-k spec-mono" data-i18n="metaTools">TOOLS &amp; STACK</span>
+              <div class="meta-tools" id="modalTools"></div>
+            </div>
+          </div>
+
+          <!-- Visual Engineering Timeline: Problem -> Approach -> Result -->
+          <div class="case-timeline">
+            <section class="timeline-row">
+              <div class="timeline-rail">
+                <span class="rail-marker"></span>
+                <span class="rail-step spec-mono">01 / PROBLEM</span>
+                <h4 data-i18n="stage1Title">문제 정의 및 목표</h4>
+              </div>
+              <div class="timeline-content">
+                <p id="stageBackground"></p>
+              </div>
+            </section>
+
+            <section class="timeline-row">
+              <div class="timeline-rail">
+                <span class="rail-marker"></span>
+                <span class="rail-step spec-mono">02 / APPROACH</span>
+                <h4 data-i18n="stage2Title">설계·해석 및 구현</h4>
+              </div>
+              <div class="timeline-content">
+                <ul class="case-list" id="stageProcess"></ul>
+              </div>
+            </section>
+
+            <section class="timeline-row timeline-result">
+              <div class="timeline-rail">
+                <span class="rail-marker active"></span>
+                <span class="rail-step spec-mono navy">03 / RESULT</span>
+                <h4 data-i18n="stage3Title">정량적 성과</h4>
+              </div>
+              <div class="timeline-content">
+                <ul class="case-list" id="stageResults"></ul>
+              </div>
+            </section>
+          </div>
+
+          <!-- Bottom High-Resolution Gallery Slider -->
+          <section class="case-gallery-section">
+            <div class="gallery-section-head">
+              <div>
+                <span class="spec-mono muted">04 / VISUAL ARCHIVE</span>
+                <h4 data-i18n="galleryTitle">연구 · 설계 · 제작 갤러리</h4>
+              </div>
+              <span class="spec-mono muted gallery-counter-badge" id="galleryCounter">1 / 1</span>
+            </div>
+
+            <div class="gallery-slider">
+              <div class="gallery-stage">
+                <button type="button" class="slider-btn prev" id="galleryPrevBtn" aria-label="Previous photo">‹</button>
+                <img id="galleryMainImg" src="" alt="" />
+                <button type="button" class="slider-btn next" id="galleryNextBtn" aria-label="Next photo">›</button>
+                <button type="button" class="gallery-zoom-btn spec-mono" id="galleryZoomBtn" title="Expand fullscreen">
+                  <span>EXPAND +</span>
+                </button>
+              </div>
+              <div class="gallery-caption-row">
+                <p id="galleryCaption"></p>
+              </div>
+              <div class="gallery-thumbs" id="galleryThumbs"></div>
+            </div>
+          </section>
+        </article>
+      </div>
+
+      <!-- Prev / Next Case Study Bar -->
+      <div class="modal-footer-bar">
+        <button type="button" class="btn btn-sm btn-outline" id="prevProjectBtn" data-i18n="prevProject">← 이전 프로젝트</button>
+        <button type="button" class="btn btn-sm btn-outline" id="nextProjectBtn" data-i18n="nextProject">다음 프로젝트 →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FULLSCREEN LIGHTBOX -->
+  <div class="lightbox-backdrop" id="lightbox" role="dialog" aria-modal="true" aria-label="Fullscreen image viewer" hidden>
+    <button type="button" class="lightbox-close" id="lightboxCloseBtn" aria-label="Close">×</button>
+    <button type="button" class="lightbox-arrow prev" id="lightboxPrevBtn" aria-label="Previous image">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption>
+        <span id="lightboxCaption"></span>
+        <span class="spec-mono" id="lightboxCounter"></span>
+      </figcaption>
+    </figure>
+    <button type="button" class="lightbox-arrow next" id="lightboxNextBtn" aria-label="Next image">›</button>
+  </div>
+
+  <!-- Minimal Flat Toast -->
+  <div class="toast spec-mono" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
