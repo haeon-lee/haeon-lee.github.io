@@ -93,7 +93,7 @@ window.PORTFOLIO_DATA = {
         '복합곡면 Part/Surface 모델링, 대형 어셈블리 간섭 검토, DMU Kinematics, FDM 공차 보정 및 시제품 반복 제작',
       skill2Title: 'CAE / 해석',
       skill2Desc:
-        '구조 강성·응력 거동 검토 및 1DOF 동적 진동 전달률(FRF)·공진 대역 실험-해석 연계 검증',
+        '구조 강성·응력 해석(ANSYS), 열·공정 시스템 시뮬레이션(Aspen HYSYS) 및 1DOF 동적 진동 전달률(FRF)·공진 대역 검증',
       skill3Title: '프로그래밍',
       skill3Desc:
         '실험 데이터 처리·시각화, ESP32/Arduino 센서 제어 및 필터링 펌웨어, 3D 인터랙티브 시뮬레이션',
@@ -208,7 +208,7 @@ window.PORTFOLIO_DATA = {
         'Complex surface/part modeling, large-assembly interference checks, DMU Kinematics, FDM shrinkage compensation, and rapid prototyping',
       skill2Title: 'CAE / Analysis',
       skill2Desc:
-        'Structural stiffness and stress evaluation, 1DOF dynamic transmissibility (FRF), and experimental resonance correlation',
+        'Structural stiffness & stress FEA (ANSYS), thermal/process system simulation (Aspen HYSYS), and 1DOF dynamic transmissibility (FRF) resonance correlation',
       skill3Title: 'Programming',
       skill3Desc:
         'Engineering data analysis & visualization, ESP32/Arduino real-time sensor control & filtering firmware, and 3D interactive simulation',
