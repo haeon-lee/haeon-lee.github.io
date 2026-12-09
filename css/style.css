@@ -296,6 +296,20 @@ button {
   background-color: var(--surface-alt);
 }
 
+.btn-resume {
+  border-color: var(--navy);
+  color: var(--navy);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.btn-resume:hover {
+  background-color: var(--navy);
+  border-color: var(--navy);
+  color: var(--surface);
+}
+
 /* ==========================================================================
    01. HERO SECTION
    ========================================================================== */
